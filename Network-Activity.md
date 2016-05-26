@@ -2,7 +2,7 @@
 
 The modified Google Maps client appears to be requesting these files.
 
-**Every link uses the https protocol.
+**Every link uses the https protocol.**
 
 * `www.google.com/maps/_/js/k=maps.m.en.{$vars[0]}.O/m={some long string here}/rt=j/d=0/rs={$vars[1]}/t=zcms`
   (JavaScript, 3 different requests)
